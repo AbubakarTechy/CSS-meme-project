@@ -1,0 +1,15 @@
+# Development Notes
+
+A styling and accessibility checklist for the CSS meme project.
+
+## Review checklist
+- [ ] Keep the meme image and caption visually balanced.
+- [ ] Use responsive sizing so content fits small screens.
+- [ ] Maintain readable contrast and sensible typography.
+- [ ] Add alternative text for meaningful images.
+- [ ] Avoid horizontal scrolling at common viewport widths.
+
+## Next improvement ideas
+- Consolidate repeated CSS declarations.
+- Use consistent spacing and sizing tokens.
+- Test the design in both narrow and wide layouts.
